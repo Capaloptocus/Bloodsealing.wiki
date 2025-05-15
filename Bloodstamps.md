@@ -1,0 +1,3 @@
+**Bloodstamps** are the method by which the mod's **blood seals** are applied, and are often carved from bone. To get started place a bone, a knife, and a bottle of blood in the crafting grid to create a **Blank Bloodstamp**.
+
+To carve a specific stamp, right-click with the blank bloodstamp to open up the carving GUI. This will initially appear empty, but place a knife in it to bring up the available stamps. Pick one to carve the bloodstamp into the selected shape. Finally, hold a bottle of blood in your off-hand and the carved stamp in your main hand to ink your stamp with the selected entity's blood. This will give you an inked bloodstamp, which you can use to place a bloodseal by right-clicking on a block.
