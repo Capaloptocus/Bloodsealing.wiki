@@ -1,0 +1,1 @@
+This is a list of what each seal does, and how to use it.
