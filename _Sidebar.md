@@ -2,4 +2,4 @@
 # [[Knives and Blood]]
 # [[Bloodstamps]]
 # [[Bloodseals]]
-### [[Seal of Defence]]
+* ## [[Seal of Defence]]
