@@ -1,0 +1,1 @@
+Right-click on a block with this inked bloodstamp to place a Seal of Containment. This seal will prevent the entity whose blood you inked the stamp with from leaving the area, so long as it's within the area to begin with. For example, if you inked the stamp with sheep's blood, every sheep within 6 blocks will be prevented from leaving the area.
