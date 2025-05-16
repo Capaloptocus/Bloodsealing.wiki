@@ -1,0 +1,1 @@
+When the Seal of Health is placed, it will heal the entity whose blood was applied to it when they come within range.
