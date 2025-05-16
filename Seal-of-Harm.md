@@ -1,0 +1,1 @@
+When the Seal of Harm is placed, it will damage the entity whose blood was applied to it if they come within range. Useful for mob farming!
