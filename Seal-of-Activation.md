@@ -1,0 +1,1 @@
+The Seal of Activation is a simple one. Once placed, it will give off a redstone signal if the entity whose blood was applied to it is within range.
